@@ -194,6 +194,13 @@ Writers were fixed so this cannot recur: `scripts/pass_at_k.py` writes the
 The ablation and checkpoint-regression writers are no longer in this repo, so
 their files were stamped in place. Every value is unchanged.
 
+**Retired 2026-12-24 (story 131.155).** `scripts/cost_latency_benchmark.py` and
+its three outputs named above have left the repo. The script priced every run
+from GPT-4o prices written into it with no date or source, and its non-dry-run
+branch had no latency or pass/fail measurement at all. Cost per solved task now
+comes only from `scripts/cost_of_pass.py`, which refuses a price without a source
+and a retrieval date (`docs/cost-of-pass.md`).
+
 ---
 
 ## 4. `toke_eval/pass_at_k.py` — schema mismatch — NO number reached publication
